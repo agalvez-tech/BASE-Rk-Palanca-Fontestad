@@ -37,7 +37,7 @@ export const CRM = [
     id: 'valorador',
     etiqueta: 'Herramienta · Valoración',
     nombre: 'VALORADOR',
-    desc: 'Valora una vivienda en pocos pasos',
+    desc: 'Valorador de inmuebles',
     url: 'https://valorador-lnm4vz5g7q-ew.a.run.app/',
     estilo: 'firmas',
     icono: '🏠',
