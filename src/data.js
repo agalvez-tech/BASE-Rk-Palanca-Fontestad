@@ -34,6 +34,15 @@ export const CRM = [
     icono: 'IA',
   },
   {
+    id: 'valorador',
+    etiqueta: 'Herramienta · Valoración',
+    nombre: 'VALORADOR',
+    desc: 'Valora una vivienda en pocos pasos',
+    url: 'https://valorador-lnm4vz5g7q-ew.a.run.app/',
+    estilo: 'firmas',
+    icono: '🏠',
+  },
+  {
     id: 'firmas',
     etiqueta: 'Agenda · Notaría',
     nombre: 'CALENDARIO DE FIRMAS',
